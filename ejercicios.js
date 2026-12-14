@@ -51,7 +51,15 @@ function esPalindromo(texto) {
  *   → { 'portátil': ['PC-01'], 'cámara': ['CAM-01'] }
  */
 function agruparPorTipo(equipos) {
-  // Tu código aquí
+  const agrupados = {}
+
+  for (const equipo of equipos) {
+    if (!agrupados[equipo.tipo]) {
+      agrupados[equipo.tipo] = []
+    }
+    agrupados[equipo.tipo].push(equipo.nombre)
+  }
+  return agrupados
 }
 
 /**
