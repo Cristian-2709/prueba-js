@@ -11,7 +11,7 @@
  * Ejemplo: sumarCarrito([{ nombre: 'Lápiz', precio: 1000, cantidad: 3 }]) → 3000
  */
 function sumarCarrito(items) {
-  // Tu código aquí
+ return items.reduce((total, item) => total + item.precio * item.cantidad, 0);
 }
 
 /**
