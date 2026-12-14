@@ -20,7 +20,9 @@ function sumarCarrito(items) {
  * Ejemplo: contarVocales('Canción') → 3
  */
 function contarVocales(texto) {
-  // Tu código aquí
+  const sinTildes = texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  const vocales = sinTildes.match(/[aeiou]/g)
+  return vocales ? vocales.length : 0
 }
 
 /**
