@@ -69,7 +69,8 @@ function agruparPorTipo(equipos) {
  * Ejemplos: validarCorreo('ana@empresa.co') → true · validarCorreo('ana@empresa') → false
  */
 function validarCorreo(correo) {
-  // Tu código aquí
+  if (typeof correo !== 'string') return false
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)
 }
 
 module.exports = { sumarCarrito, contarVocales, esPalindromo, agruparPorTipo, validarCorreo }
