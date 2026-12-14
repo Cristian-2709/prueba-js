@@ -1,4 +1,4 @@
-# Prueba Tecnica JavaScript - Practicante de Desarrollo de Software (DIT)
+# Prueba Tecnica JavaScript - Practicante de Desarrollo de Software (DTI)
 
 Solucion a los 5 ejercicios de logica en JavaScript para el proceso de seleccion en **Emprende Tu Carrera (ETC)**.
 
@@ -45,3 +45,4 @@ El proyecto utiliza el corredor de pruebas nativo de Node.js
 
 ```bash
 node --test
+```
